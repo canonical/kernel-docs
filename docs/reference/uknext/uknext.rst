@@ -28,14 +28,14 @@ Here is a step-by-step guide to get you started:
 #. Enviroment setup (one time task): UKN tracks the Ubuntu development series,
    so an Ubuntu devel chroot must be :doc:`setup <kteamtools_chroot_creation>` to properly build UKN.
 
-#. Formatting your patches: new patches must follow the Ubuntu :doc:`patch guideline <ubuntu_code_patches>`
-   and fall under the :doc:`acceptance criteria <ubuntu_acceptance_criteria>` - read them carefully, code not following
+#. Formatting your patches: new patches must follow the Ubuntu patch guidelines and fall under the
+   :doc:`acceptance criteria </reference/patch-acceptance-criteria>` - read them carefully, code not following
    these guidelines will likely be rejected.
 
 #. The Ubuntu kernel config: learn how to apply :doc:`kernel config changes <kernel_config>` to UKN.
 
 #. Kernel build: before submitting any pull request, make sure your kernel
-   :doc:`builds in a clean chroot <fdr_build_the_kernel.html>`.
+   :doc:`builds in a clean chroot <fdr_build_the_kernel>`.
 
 #. Contributing your changes: go to your Forgejo fork/topic-branch page, click on the
    ``New Pull Request`` button, fill a sensible commit message and send your
@@ -51,8 +51,6 @@ Quick index
 
    ukn_workflow
    kteamtools_chroot_creation
-   ubuntu_acceptance_criteria
-   ubuntu_code_patches
    kernel_config
    fdr_build_the_kernel
    ukn_forgejo_access
