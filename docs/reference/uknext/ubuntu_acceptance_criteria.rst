@@ -12,7 +12,7 @@ A patch falls into 3 categories:
 
 3. It is part of the stable upstream for the desired kernel version, but picking it with the stable upstream patches may be delayed and there’s a request to have the specific patch as soon as possible.
 
-!!!No matter the category, make sure you follow our guidelines before submission. Check out `Ubuntu code patches guideline`_ page. The patch should always be based on a recent kernel and expect to resubmit again if the tip changes and the patch has conflicts.
+!!!No matter the category, make sure you follow our guidelines before submission. Check out :doc:`Ubuntu code patches guideline <ubuntu_code_patches>` page. The patch should always be based on a recent kernel and expect to resubmit again if the tip changes and the patch has conflicts.
 
 Usually, the third scenario has the biggest rate of approval if it’s done correctly. 
 
@@ -38,7 +38,3 @@ Note: This assumes the patch already follows our guidelines of corectness.
 - **Quality**: not a very common reason, but the patch may not fit into our standards of code quality or may not serve any real purpose.
 
 - **Lack of time**: maintaining these patches, with all the arguments from above, will be time-consuming on our side, and we don’t have the resources to both do this and deliver a stable Linux OS
- 
-
-.. LINKS
-.. _Ubuntu code patches guideline: ./ubuntu_code_patches.html
