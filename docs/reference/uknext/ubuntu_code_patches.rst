@@ -1,6 +1,7 @@
 .. meta::
    :description: Ubuntu Kernel patches guidelines. Understanding the cateories of patches and how to format them.
 .. owners:: bjdean
+.. tags:: reference
 
 Ubuntu code patches guideline
 =============================
