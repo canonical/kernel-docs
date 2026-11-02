@@ -1,3 +1,7 @@
+.. meta::
+   :description: The workflow behind the production of the Ubuntu Kernel Next snapshots.
+.. owners:: bjdean
+
 Ubuntu Kernel Next workflow
 ===========================
 

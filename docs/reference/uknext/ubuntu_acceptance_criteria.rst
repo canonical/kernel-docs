@@ -1,3 +1,7 @@
+.. meta::
+   :description: Ubuntu Kernel acceptace criteria. Understanding the categories of patches and why they might or might not be accepted.
+.. owners:: bjdean
+
 Ubuntu patches acceptance criteria
 ==================================
 

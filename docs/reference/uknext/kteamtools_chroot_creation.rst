@@ -1,3 +1,7 @@
+.. meta::
+   :description: Ubuntu Kernel build initial setup. Preparing to build the kernel.
+.. owners:: bjdean
+
 Building the Ubuntu kernel: initial setup
 =========================================
 

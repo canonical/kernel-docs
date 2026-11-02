@@ -1,3 +1,8 @@
+.. meta::
+   :description: Building Ubuntu Kernel Next in a chroot. Ensuring patches build successfully before submitting them.
+.. owners:: bjdean
+
+ 
 Building the Ubuntu kernel: fakeroot debian/rules
 =================================================
 
