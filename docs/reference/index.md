@@ -4,6 +4,9 @@ myst:
     description: "Reference guides for Ubuntu kernel development processes. Explore kernel variants, patch formats, acceptance criteria, upload rights, and terminology."
 ---
 
+```{owners} team:ckt-docs
+```
+
 # Reference
 
 Reference material about Ubuntu kernel development processes, terminology, and

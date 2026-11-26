@@ -4,6 +4,9 @@ myst:
     description: "Guides for Ubuntu kernel development. Learn how to obtain source code, build kernels, test pre-release versions, and contribute to the documentation."
 ---
 
+```{owners} team:ckt-docs
+```
+
 # How-to guides
 
 These guides accompany through the various stages of building and publishing
