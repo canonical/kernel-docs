@@ -6,7 +6,7 @@ myst:
 
 (how-to-develop-kernel-modules)=
 
-```{owners} rossporter506
+```{owners} team:ckt-iot
 ```
 
 # How to develop kernel modules for Ubuntu

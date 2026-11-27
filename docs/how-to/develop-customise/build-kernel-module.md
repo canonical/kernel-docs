@@ -4,7 +4,7 @@ myst:
     description: "How to rebuild a single Ubuntu kernel module out-of-tree to quickly test a patch, without rebuilding the entire kernel."
 ---
 
-```{owners} ogandojose
+```{owners} team:ckt-iot
 ```
 
 # How to rebuild a single kernel module

@@ -4,7 +4,7 @@ myst:
     description: "Understand Ubuntu kernel variants including development, optimized, OEM, and HWE kernels. Learn about git branching strategies and lifecycles."
 ---
 
-```{owners} anthonywong
+```{owners} team:ckt-oem
 ```
 
 (ref-ubuntu-kernel-variants-branches)=
