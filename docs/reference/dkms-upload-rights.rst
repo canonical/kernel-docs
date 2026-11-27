@@ -1,6 +1,8 @@
 .. meta::
    :description: DKMS (Dynamic Kernel Module Support) upload rights for Ubuntu. Understand permissions, responsibilities, and application procedures.
 
+.. owners:: team:ckt-docs
+
 DKMS upload rights
 ##################
 
