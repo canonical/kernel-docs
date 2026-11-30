@@ -4,7 +4,7 @@ myst:
     description: "Ubuntu kernel terminology glossary. Find definitions for SRU, DKMS, HWE, edge kernels, and other kernel development terms. Quick reference guide."
 ---
 
-```{owners} khbecker
+```{owners} team:ckt-hwe
 ```
 
 ```{tags} sru, release pockets, signoff

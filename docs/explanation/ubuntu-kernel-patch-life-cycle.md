@@ -4,7 +4,7 @@ myst:
     description: "Understand how a kernel patch moves from a bug report through upstream review and into the Ubuntu kernel."
 ---
 
-```{owners} khbecker, mrphilcox 
+```{owners} team:ckt-hwe
 ```
 
 # Ubuntu kernel patch life cycle
