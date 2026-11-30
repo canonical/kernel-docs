@@ -322,6 +322,7 @@ extensions = [
     "sphinx_llm.txt",
     "owners",
     "sphinx_tags",
+    "sphinx.ext.graphviz",
 ]
 
 # Excludes files or directories from processing
