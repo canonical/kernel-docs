@@ -4,6 +4,9 @@ myst:
     description: "How to contribute to the Ubuntu Kernel documentation, the requirements to do so and the processes used."
 ---
 
+```{owners} team:ckt-docs
+```
+
 # How to contribute to Kernel documentation
 
 We believe that everyone has something valuable to contribute, whether you're a

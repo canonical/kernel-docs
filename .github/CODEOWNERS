@@ -3,4 +3,5 @@
 ######################################
 
 # Default reviewer for any pull requests in the canonical/kernel-docs repository
-* @bjdean-canonical
+# This is the Canonical kernel technical author team
+* @canonical/ckt-docs

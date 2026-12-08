@@ -141,3 +141,4 @@ The 5-stage pipeline helps documentation become more reasoning-friendly for LLMs
   - `audit-docs.md` - Audit criteria and procedure
   - `rewrite-docs.md` - Rewrite guidelines
   - `consistency-check-docs.md` - Cross-doc consistency checks
+
