@@ -33,7 +33,7 @@ Understanding them helps you choose the right kernel for testing, development, o
 :maxdepth: 1
 
 ubuntu-kernels
-uknext/uknext
+uknext
 hwe-kernels
 oem-kernels
 mainline-builds

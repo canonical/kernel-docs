@@ -49,11 +49,11 @@ Quick index
 .. toctree::
    :maxdepth: 1
 
-   ukn_workflow
-   kteamtools_chroot_creation
-   kernel_config
-   fdr_build_the_kernel
-   ukn_forgejo_access
+   uknext/ukn_workflow
+   uknext/kteamtools_chroot_creation
+   uknext/kernel_config
+   uknext/fdr_build_the_kernel
+   uknext/ukn_forgejo_access
 
 .. _repository: https://kernel.ubuntu.com/forgejo/ubuntu-kernel-next/linux
 .. _fork: https://kernel.ubuntu.com/forgejo/ubuntu-kernel-next/linux/fork
