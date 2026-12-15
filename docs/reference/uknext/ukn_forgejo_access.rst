@@ -1,7 +1,6 @@
 .. meta::
    :description: Getting access to the Canonical Kernel Team Forgejo git repository.
 .. owners:: bjdean
-.. tags:: reference
 
 Getting Access to Ubuntu Kernel Forgejo
 =======================================
