@@ -1,6 +1,6 @@
 .. meta::
    :description: Ubuntu Kernel Next - a periodic, read-only snap shot of linux-unstable provided to help third-parties merge their code.
-.. owners:: bjdean
+.. owners:: bjdean-canonical
 
 Ubuntu Kernel Next
 ==================
