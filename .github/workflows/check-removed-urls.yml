@@ -31,6 +31,10 @@ jobs:
           repository: canonical/sphinx-stack
           path: sphinx-stack
       - uses: actions/setup-python@v6
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y graphviz
       - name: Build docs
         run: |
           for dir in compare base; do
