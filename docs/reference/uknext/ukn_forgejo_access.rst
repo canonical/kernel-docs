@@ -65,7 +65,9 @@ Copy and Save the Token at the top of your page. This will be used as your passw
 
 To Push to your private repository ensure that your username:token is present in the git url.
 
-git push https://<username>:<TOKEN>@kernel.ubuntu.com/forgejo/<USERNAME>/<REPO>.git
+.. code-block:: shell
+
+	git push https://<username>:<TOKEN>@kernel.ubuntu.com/forgejo/<USERNAME>/<REPO>.git
 
 .. note:: Due to the firewall restrictions uploads must be limited to no greater than 10MB in size
 

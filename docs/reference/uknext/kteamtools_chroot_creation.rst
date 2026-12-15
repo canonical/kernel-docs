@@ -13,7 +13,7 @@ kernel will be built in a Resolute chroot, etcetc.
 A detailed explanation of what a chroot is and how it works is beyond the scope
 of this document, please refer to the following `chroot`_ page for more information.
 
-At the time of this writing, the :doc:`UKN <uknext>` tracks the Ubuntu Stonking series, thus the
+At the time of this writing, the :doc:`UKN <../uknext>` tracks the Ubuntu Stonking series, thus the
 example below will build a Stonking chroot: substitute Stonking with the active Ubuntu
 devel series at the time of reading this doc.
 
@@ -66,4 +66,4 @@ To exit the chroot:
        logout
        $
 
-.. _chroot: https://help.ubuntu.com/community/BasicChroot
+.. _chroot: https://wiki.debian.org/chroot
