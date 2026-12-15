@@ -22,6 +22,6 @@ then percolate down to UKN in the subsequent sync phase.
 
 - **Merge pull req. A**: assuming patchset A is sound, follows Ubuntu Kernel :doc:`patches guideline </reference/stable-patch-format>` and :doc:`acceptance criteria </reference/patch-acceptance-criteria>`, the Ubuntu kernel team will step in, take patchset A and apply it to **linux-unstable vX+1**.
 
-- **Sync**: at the susequent sync step between **linux-unstable** and **UKN**, patchset A will finally show up in **UKN vX+1**.
+- **Sync**: at the subsequent sync step between **linux-unstable** and **UKN**, patchset A will finally show up in **UKN vX+1**.
 
 Wash, rinse and repeat.

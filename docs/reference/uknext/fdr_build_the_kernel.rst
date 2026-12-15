@@ -3,8 +3,8 @@
 .. owners:: bjdean
 .. tags:: reference
 
-Building the Ubuntu kernel: fakeroot debian/rules
-=================================================
+Building the Ubuntu kernel: :spellexception:`fakeroot` debian/rules
+===================================================================
 
 Before submitting any patch, make sure it builds inside the devel chroot (e.g. Stonking):
 
@@ -36,18 +36,18 @@ Cross compiling is a matter of setting the target ``dpkg-architecture`` before s
         (stonking-amd64)$ fakeroot debian/rules binary
 
 These are the available ``dpkg-architecture`` targets, and the corresponding
-Kbuild vars:
+``Kbuild`` vars:
 
-+---------------------+----------+----------------------+-------------------+
-| Target architecture | ARCH     | CROSS_COMPILE        | dpkg-architecture |
-+=====================+==========+======================+===================+
-| arm64               | arm64    | aarch64-linux-gnu-   | arm64             |
-+---------------------+----------+----------------------+-------------------+
-| armhf               | arm      | aarch64-linux-gnu-   | armhf             |
-+---------------------+----------+----------------------+-------------------+
-| ppc64el             | powerpc  | aarch64-linux-gnu-   | ppc64el           |
-+---------------------+----------+----------------------+-------------------+
-| riscv64             | riscv    | aarch64-linux-gnu-   | riscv64           |
-+---------------------+----------+----------------------+-------------------+
-| s390x               | s390x    | aarch64-linux-gnu-   | s390x             |
-+---------------------+----------+----------------------+-------------------+
++---------------------+---------------------------+----------------------+-------------------+
+| Target architecture | ARCH                      | CROSS_COMPILE        | dpkg-architecture |
++=====================+===========================+======================+===================+
+| arm64               | arm64                     | aarch64-linux-gnu-   | arm64             |
++---------------------+---------------------------+----------------------+-------------------+
+| armhf               | arm                       | aarch64-linux-gnu-   | armhf             |
++---------------------+---------------------------+----------------------+-------------------+
+| ppc64el             | :spellexception:`powerpc` | aarch64-linux-gnu-   | ppc64el           |
++---------------------+---------------------------+----------------------+-------------------+
+| riscv64             | riscv                     | aarch64-linux-gnu-   | riscv64           |
++---------------------+---------------------------+----------------------+-------------------+
+| s390x               | s390x                     | aarch64-linux-gnu-   | s390x             |
++---------------------+---------------------------+----------------------+-------------------+

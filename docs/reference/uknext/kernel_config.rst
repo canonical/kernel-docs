@@ -7,19 +7,19 @@ Working with the Ubuntu kernel config
 =====================================
 
 The Ubuntu kernel source tree produces several kernel binaries, one for each valid
-combination of architecture (amd64, arm64, ppc64el, etc) and flavour (generic,
-lowlatency, 64k-pages, etc), and each of this combination requires a
-corresponding .config file.
+combination of architecture (``amd64``, ``arm64``, ``ppc64el``, etc.) and flavour (``generic``,
+``lowlatency``, ``64k-pages``, etc.), and each of this combination requires a
+corresponding ``.config`` file.
 
 Once a new patch is applied, or after a rebase on a new upstream release, all
-.config files need to be refreshed (config options could have been added/removed
-or renamed, their dependencies could have changed, etcetc) and we must assure
+``.config`` files need to be refreshed (config options could have been added/removed
+or renamed, their dependencies could have changed, etc.) and we must assure
 that some critical config options are always match a specific value in order to
 have a sound kernel.
 
 The Ubuntu approach is to store all config information (config name,
 per-arch/per-flavour value and other useful metadata) into a single text file
-(``debian.master/config/annotations``) and generate the required .config file at
+(``debian.master/config/annotations``) and generate the required ``.config`` file at
 build time.
 
 To know more about annotations inner working, refer to this `document`_.
@@ -38,7 +38,7 @@ Annotations format is self-explanatory:
        CONFIG_6LOWPAN_DEBUGFS    policy<{'amd64': 'n', 'arm64': 'n', 'armhf': 'n', 'ppc64el': 'n', 'riscv64': 'n', 's390x': '-'}>
        ...
 
-nonetheless, a helper script (``debian/scripts/misc/annotations``) is provided to ease querying and modifying the configutation.
+nonetheless, a helper script (``debian/scripts/misc/annotations``) is provided to ease querying and modifying the configuration.
 
 For example, to find the value of a specific option:
 

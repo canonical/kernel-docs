@@ -42,3 +42,4 @@ UKN
 usbio
 ZFS
 maintainer's
+chroot

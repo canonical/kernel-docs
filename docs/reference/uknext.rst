@@ -25,7 +25,7 @@ you think it's ready.
 
 Here is a step-by-step guide to get you started:
 
-#. Enviroment setup (one time task): UKN tracks the Ubuntu development series,
+#. Environment setup (one time task): UKN tracks the Ubuntu development series,
    so an Ubuntu devel chroot must be :doc:`setup <uknext/kteamtools_chroot_creation>` to properly build UKN.
 
 #. Formatting your patches: new patches must follow the Ubuntu patch guidelines and fall under the

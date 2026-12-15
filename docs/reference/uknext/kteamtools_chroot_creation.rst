@@ -8,7 +8,7 @@ Building the Ubuntu kernel: initial setup
 
 Ubuntu packages (and thus kernels) are always built in a chroot matching their
 series: e.g., a Stonking package will be built a Stonking chroot, a Resolute
-kernel will be built in a Resolute chroot, etcetc.
+kernel will be built in a Resolute chroot, etc.
 
 A detailed explanation of what a chroot is and how it works is beyond the scope
 of this document, please refer to the following `chroot`_ page for more information.

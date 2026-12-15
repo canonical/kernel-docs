@@ -53,7 +53,7 @@ Canonical VPN. This process is required for vetted customers/partners.
 
 #. Navigate to Accounts -> Settings -> `Application <ckctforgejo_applications_>`_
 
-#. Under **Generate A New Token**, appropiately name and select the Repository
+#. Under **Generate A New Token**, appropriately name and select the Repository
    & Organization Access
 
 #. Under **Permissions**, select the **repository** dropdown and choose
@@ -63,7 +63,7 @@ Canonical VPN. This process is required for vetted customers/partners.
 
 Copy and Save the Token at the top of your page. This will be used as your password.
 
-To Push to your private repository ensure that your username:token is present in the git url.
+To Push to your private repository ensure that your username:token is present in the git URL.
 
 .. code-block:: shell
 
