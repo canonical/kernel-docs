@@ -1,6 +1,6 @@
 .. meta::
    :description: Building Ubuntu Kernel Next in a chroot. Ensuring patches build successfully before submitting them.
-.. owners:: bjdean-canonical
+.. owners:: team:ckt-devel
 
 Building the Ubuntu kernel: :spellexception:`fakeroot` debian/rules
 ===================================================================

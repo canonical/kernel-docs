@@ -1,6 +1,6 @@
 .. meta::
    :description: Ubuntu Kernel build configuration. Understanding the config annotations.
-.. owners:: bjdean-canonical
+.. owners:: team:ckt-devel
 
 Working with the Ubuntu kernel config
 =====================================
