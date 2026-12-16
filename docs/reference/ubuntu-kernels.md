@@ -69,7 +69,7 @@ It is a fast-moving target designed to track the latest upstream Linux developme
 
 ### Ubuntu Kernel Next (UKN)
 
-Because the `linux-unstable` kernel moves too fast for larger integration work, the Canonical Kernel Team maintains the [Ubuntu Kernel Next] tree.
+Because the `linux-unstable` kernel moves too fast for larger integration work, the Canonical Kernel Team maintains the {doc}`uknext` tree.
 UKN integration tree designed to bridge the gap between the volatility of `linux-unstable` and the stability required for partner development.
 
 * **Workflow:** It is a periodic, read-only snapshot of `linux-unstable`.
@@ -223,5 +223,4 @@ It contains the linear history of all the stable releases published for that ker
 
 [Ubuntu kernels from Canonical]: https://ubuntu.com/kernel
 [linux-unstable tree]: https://code.launchpad.net/~ubuntu-kernel/ubuntu/+source/linux/+git/unstable
-[Ubuntu Kernel Next]: https://canonical-kteam-docs.readthedocs-hosted.com/public/reference/kernels/uknext/uknext.html
 [Ubuntu kernel variants from Canonical]: https://ubuntu.com/kernel/variants

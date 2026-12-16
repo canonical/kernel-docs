@@ -1,0 +1,30 @@
+digraph {
+  "linux-unstable vX" [group="c1"]
+  "linux-unstable vX+1" [group="c1"]
+  "linux-unstable vX+2" [group="c1"]
+
+  "UKN vX fork + patchset A" [group="c3"]
+  "UKN vX+1 fork + patchset B" [group="c3"]
+
+  "UKN vX" [group="c4"]
+  "UKN vX+1" [group="c4"]
+
+  "linux-unstable vX" -> "linux-unstable vX+1"
+  "linux-unstable vX+1" -> "linux-unstable vX+2"
+
+  "linux-unstable vX" -> "UKN vX" [label="Sync"]
+  "linux-unstable vX+1" -> "UKN vX+1" [label="Sync"]
+
+  "UKN vX" ->  "UKN vX fork + patchset A" [label="Fork + devel"]
+  "UKN vX+1" -> "UKN vX+1 fork + patchset B" [label="Fork + devel"]
+
+  "UKN vX fork + patchset A" -> "UKN vX" [label="Pull req. A"]
+  "UKN vX+1 fork + patchset B" -> "UKN vX+1" [label="Pull req. B"]
+ 
+  "UKN vX" -> "linux-unstable vX+1" [label="Merge pull req. A"]
+  "UKN vX+1" -> "linux-unstable vX+2" [label="Merge pull req. B"]
+
+  {rank=same; "linux-unstable vX"; "UKN vX"; "UKN vX fork + patchset A";}
+  {rank=same; "linux-unstable vX+1"; "UKN vX+1"; "UKN vX+1 fork + patchset B";}
+  {rank=same; "linux-unstable vX+2";}
+}
